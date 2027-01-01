@@ -15,7 +15,7 @@ group :development, :test do
   gem 'rack-test', '~> 2.3.0'
   gem 'guard', '~> 2.21.0'
   gem 'guard-rspec', '~> 4.7.3'
-  gem 'simplecov', '~> 1.3.0'
+  gem 'simplecov', '~> 1.4.0'
 end
 
 group :production do
