@@ -1,4 +1,4 @@
-ruby '4.0.10'
+ruby '4.1.0'
 source 'https://rubygems.org'
 
 gem 'rake', '~> 13.4.0'
